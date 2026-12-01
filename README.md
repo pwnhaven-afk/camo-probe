@@ -1,11 +1,9 @@
-# camo probe
+# camo probe 2
 
-![c1](https://httpbin.org/image/png)
+![r1](https://httpbingo.org/redirect-to?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F)
 
-![c2](http://169.254.169.254/latest/meta-data/)
+![r2](https://httpbingo.org/redirect-to?url=http%3A%2F%2F10.0.0.1%2Fx.png)
 
-![c3](http://10.0.0.1/x.png)
+![r3](https://httpbingo.org/redirect-to?url=http%3A%2F%2Flocaltest.me%2Fx.png)
 
-![c4](http://localtest.me/x.png)
-
-![c5](http://2130706433/x.png)
+![r4](https://httpbin.org/redirect-to?url=http%3A%2F%2F169.254.169.254%2Flatest%2Fmeta-data%2F)
